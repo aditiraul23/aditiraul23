@@ -11,8 +11,8 @@ agents that write test cases, generate Playwright scripts, and fix failing tests
 
 | Project | What it does | Tech |
 | --- | --- | --- |
-|[ [AI Test Case Generator Agent](https://github.com/aditiraul23/ai-testcase-generator-agent](https://github.com/aditiraul23/TC_Generator_Agent)) | Turns a requirement into validated test cases (happy path, error, boundary) with RAG, memory and a human review step, exported to CSV | Python, LangGraph, LangChain, ChromaDB, Groq |
-| [Markdown-Driven QA Agents](https://github.com/aditiraul23/markdown-qa-agents) | Two no-code agents: one writes test cases, one explores a live site with Playwright MCP and writes Page Object Model tests, then runs and fixes them | Claude Code Skills, Cursor Rules, Playwright MCP |
+| [AI Test Case Generator Agent](https://github.com/aditiraul23/langgraph-testcase-generator) | Turns a requirement into validated test cases (happy path, error, boundary) with RAG, memory and a human review step, exported to CSV | Python, LangGraph, LangChain, ChromaDB, Groq |
+| [Markdown-Driven QA Agents](https://github.com/aditiraul23/markdown-qa-agents) | Two no-code agents for Claude Code and Cursor: one writes test cases (CSV/JSON), the other writes a Playwright TypeScript Page Object Model suite and runs and self-heals it (up to 2 fixes) | Claude Code Skills, Cursor Rules, Playwright MCP, Playwright |
 
 ## 💼 What I Do
 - UI, API and end-to-end test automation with Playwright and Selenium, using Page Object Model
